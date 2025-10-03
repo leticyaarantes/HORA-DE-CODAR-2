@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora de Codar 2</title>
+</head>
+<body>
+    <script>
+        //9. Escreva um programa para ler o ano de nascimento de uma pessoa e escrever uma mensagem que diga se ela poderá ou não votar este ano (não é necessário considerar o mês em que ela nasceu).
+        var anoAtual = 2025;
+        var idade = 0;
+        ano = parseInt(prompt("Qual o ano de seu nascimento?"));
+
+        idade = anoAtual - ano;
+
+        if(idade < 18){
+            alert("Você não poderá votar esse ano.");
+        } else if(idade >= 18){
+            alert("Você poderá votar esse ano.")
+        }
+    </script>
+</body>
+</html>

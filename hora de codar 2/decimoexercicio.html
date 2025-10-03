@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora de Codar 2</title>
+</head>
+<body>
+    <script>
+        //10. Tendo como entrada a altura e o gênero designado ao nascer (codificado da seguinte forma: 1: feminino - 2: masculino - ) de uma pessoa, construa um programa que calcule e imprima seu peso ideal, utilizando as seguintes fórmulas.
+         altura = parseFloat(prompt("Qual a sua altura? (Escreva com ponto.)"));
+        genero = parseInt(prompt("Qual o seu gênero biológico? (Considere: 1 - feminino e 2 - masculino.)"));
+
+        pesoM = (72.7 * altura) - 58
+        pesoF = (62.1 * altura) - 44.7
+        
+        if(genero == 1){
+            alert("Seu peso ideal é "+ pesoF + "kg");
+        } else if( genero == 2){
+            alert("Seu peso ideal é " + pesoM + "kg");
+        } else{
+            alert("Erro. Verifique as informações e tente novamente")
+        }
+
+    </script>
+</body>
+</html>

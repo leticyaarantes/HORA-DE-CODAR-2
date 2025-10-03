@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora de Codar 2</title>
+</head>
+<body>
+
+<script>
+    /*Faça um programa que leia 3 valores informados pelo usuário (considere que não serão informados valores iguais) e escrever a soma dos 2 maiores. */
+    
+    var n1, n2, n3, r;
+
+        n1 = parseInt(prompt("Digite o primeiro número: "));
+        n2 = parseInt(prompt("Digite o segundo número: "));
+        n3 = parseInt(prompt("Digite o terceiro número: "));
+
+        if(n1>n3 && n2>n3) {
+            r = n1 + n2;
+            alert("A soma de " + n1 + " e " + n2 + " é igual a: " + r);
+        } else if (n2>n1 && n3>n1) {
+            r = n2 + n3;
+            alert("A soma de " + n2 + " e " + n3 + " é igual a: " + r);
+        } else {
+            r = n1 + n3;
+            alert("A soma de " + n1 + " e " + n3 + " é igual a: " + r);
+        }
+</script>
+    
+</body>
+</html>
